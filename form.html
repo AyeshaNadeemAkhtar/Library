@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Form</title>
+    <link rel="stylesheet" href="formstyles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Add Your Book in Your Personal Library</h1>
+    <form>
+      <div>
+        <p class="star-symbol">* symbolizes required.</p>
+      </div>
+      <div>
+        <label for="title">Title: <span aria-hidden="true">*</span></label
+        ><br />
+        <input
+          type="text"
+          name="title"
+          id="title"
+          required
+          class="title"
+          autocomplete="on"
+        />
+      </div>
+
+      <div>
+        <label for="author">Author: <span aria-hidden="true">*</span></label
+        ><br />
+        <input
+          type="text"
+          name="author"
+          id="author"
+          required
+          class="author"
+          autocomplete="on"
+        />
+      </div>
+
+      <div>
+        <label for="noOfPages">No. Of Pages: </label><br />
+        <input
+          type="number"
+          name="noOfPages"
+          id="noOfPages"
+          class="noOfPages"
+          autocomplete="on"
+        />
+      </div>
+
+      <div>
+        <p>Have you read the book?<span aria-hidden="true">*</span></p>
+        <br />
+
+        <label>
+          <input type="radio" name="readOrNot" value="Yes" required />
+          Yes
+        </label>
+
+        <label>
+          <input type="radio" name="readOrNot" value="No" />
+          No
+        </label>
+
+        <label>
+          <input type="radio" name="readOrNot" value="current-read" />
+          Currently Reading
+        </label>
+      </div>
+
+      <div>
+        <label for="year">Year Of Publication:</label><br />
+        <input
+          type="number"
+          id="year"
+          name="yearOfPublication"
+          class="year"
+          autocomplete="on"
+        />
+      </div>
+
+      <div>
+        <label for="isbn">ISBN: </label><br />
+        <input
+          type="text"
+          id="isbn"
+          name="ISBN"
+          class="isbn"
+          maxlength="10"
+          minlength="10"
+          autocomplete="on"
+        />
+      </div>
+
+      <div>
+        <label for="cover-picture"
+          >Cover Picture: <span aria-hidden="true">*</span><br />
+        </label>
+        <input
+          type="file"
+          id="cover-picture"
+          name="cover-picture"
+          accept="image/png, image/jpeg, image/jpg"
+          class="cover-picture-input"
+        />
+      </div>
+
+      <div>
+        <button type="button" class="submit-button">Add Book</button>
+      </div>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>

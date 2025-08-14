@@ -1,0 +1,142 @@
+/* Sure CSS */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto 1fr auto;
+    
+}
+
+sidebar {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+header {
+    grid-column: 2;
+    grid-row: 1;
+    font-family: "UnifrakturMaguntia", sans-serif;
+    font-size: 3rem;
+    padding: 2rem;
+    background-color: rgb(241, 238, 195);
+    color: brown;
+}
+
+header p {
+    font-size: 1.5rem;
+}
+
+main {
+    grid-column: 2;
+    grid-row: 2 / 3;
+    
+}
+
+footer {
+    grid-column: 1 / 3;
+    grid-row: 3;
+    text-align: center;
+   
+    font-family: "UnifrakturMaguntia", sans-serif; 
+    background-color: rgb(241, 238, 195);
+    color: brown;
+    padding: 3rem;
+    font-size: 2rem;
+    
+    
+}
+
+.bg-image {
+    width: 100%;
+    height: 100%;
+}
+
+.bg-image img {
+    width: 100%;
+    object-fit: cover;
+    display: block; 
+    height: 100%;
+}
+
+ .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    grid-auto-rows: 900px; 
+    gap: 3rem;
+    padding: 3rem;
+    background-color: rgb(241, 238, 195);
+}
+
+
+
+
+.card {
+    background-color: rgb(241, 207, 164);
+    color: rgb(231, 150, 20);
+    padding: 2rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+.card img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+} 
+
+
+.card button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 2rem;
+    background-color: brown;
+    border: 2px solid brown;
+    color:rgb(238, 188, 109);
+    margin-right: 0.5rem;
+    
+} 
+
+.card button:hover {
+    shadow: 1px 1px 1px red;
+}
+/* Header */
+
+header button {
+    background-color: rgb(251, 207, 14);
+    color: brown;
+    padding: 10px 20px;
+    font-size: 2rem;
+    font-family: Roboto;
+    border: 2px solid rgb(251, 207, 14);
+    border-radius: 20px;
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.form-enter-btn:hover {
+    background-color: brown;
+    color: rgb(251, 207, 14);
+    border-color: brown;
+}

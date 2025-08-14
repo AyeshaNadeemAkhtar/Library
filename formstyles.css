@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: "UnifrakturMaguntia";
+    color: #F5F5DC;
+    text-align: center;
+    margin: 1rem;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 3rem; 
+    color: white;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+
+    
+}
+
+form {
+   
+    width: 700px;
+    height: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.star-symbol {
+    margin: 1rem;
+    color: #EED9B6
+}
+
+input[type="text"], button, input[type="number"] {
+    width: 600px;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border-radius: 20px;
+    border: 2px solid  #FFB6C1;
+    background: linear-gradient(to right, rgb(244, 125, 125), rgb(230, 154, 230));
+    color: #EED9B6;
+}
+
+form > div {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    
+}
+
+
+button:hover, input[type="file"]:hover {
+    
+    background-color: rgb(251, 207, 14);
+    color: brown;
+    border: 1px solid rgb(251, 207, 14);
+}
+
+input[type="file"] {
+    background-color: brown;
+    color: rgb(251, 207, 14);
+    border-color: brown;
+}
+
+label {
+    margin: 1rem;
+}
+
+
+
+
+/* input:invalid {
+    border: 3px solid red;
+}
+
+input:valid {
+    border: 3px solid green; */
+/* } */
+
+input:focus {
+    outline: none;
+    border: 3px solid #EED9B6;
+}
+
+
+/* check whihc property is making the form go highter */
+/* Start with JavaScript */
