@@ -114,7 +114,7 @@ footer {
 } 
 
 .card button:hover {
-    shadow: 1px 1px 1px red;
+    box-shadow: 1px 5px 5px rgb(113, 112, 112);
 }
 /* Header */
 
@@ -135,8 +135,9 @@ header {
     align-items: center;
 }
 
-.form-enter-btn:hover {
+.reset:hover, .form-enter-btn:hover {
     background-color: brown;
     color: rgb(251, 207, 14);
     border-color: brown;
+    cursor: pointer;
 }

@@ -1,7 +1,5 @@
 const STORAGE_KEY = "myLibrary";
 
-
-
 let myLibrary = [];
 
       function Book(
@@ -130,7 +128,7 @@ let myLibrary = [];
 
           card.setAttribute("class", "card");
           card.setAttribute("data-id", book.id);
-          card.setAttribute("read-status", book.readOrNot);
+       
           
 
           card.innerHTML = `
@@ -215,7 +213,7 @@ if (filename === "index.html")
 /* Understand Every THing of Code
 Work on Read status and REmove */
 
-const removeButton = document.querySelectorAll(".remove").forEach(button => {
+document.querySelectorAll(".remove").forEach(button => {
   button.addEventListener("click", function(event)  {
   const removableCard = event.target.closest("[data-id]");
   const id = removableCard.dataset.id;
@@ -257,12 +255,10 @@ Book.prototype.toggleReadStatus = function(button)
   localStorage.setItem(STORAGE_KEY, JSON.stringify(myLibrary));
 }
 
-const readButton = document.querySelector(".read");
+
 document.querySelectorAll(".read").forEach(button => {
   button.addEventListener("click", function(event)
   {
-    readButton.backgroundColor = "blue";
-    readButton.backgroundColor  = "yellow";
     const card = event.target.closest("[data-id]");
     const id = card.dataset.id;
 
@@ -281,7 +277,7 @@ document.querySelectorAll(".read").forEach(button => {
     }
     else if (book.readOrNot.includes("×")) {
       event.target.style.backgroundColor = "#8B4513";
-      event.target.style.backgroundColor = "#FFD700";
+      event.target.style.color = "#FFD700";
       event.target.style.borderColor = "#8B4513";
     }
     else
@@ -293,3 +289,5 @@ document.querySelectorAll(".read").forEach(button => {
     }
   });
 });
+
+
